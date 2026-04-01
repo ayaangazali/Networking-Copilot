@@ -37,4 +37,4 @@ docker compose build frontend backend
 ## Notes
 - The Next.js frontend is built in production mode and served with `npm run start`.
 - The backend uses `uv` to install dependencies from `pyproject.toml`/`uv.lock` and runs `uvicorn`.
-- Redis persists only in the running container (no external volume configured). Add a volume if you need persistence across restarts.
+- Redis persists only in the running container (no external volume configured).
