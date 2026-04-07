@@ -1,4 +1,4 @@
-# Networking Copilot - Docker Setup
+# Networking Copilot
 
 This repository now includes a Docker Compose setup that runs the backend, frontend, and Redis together.
 
